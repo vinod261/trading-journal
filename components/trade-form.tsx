@@ -109,7 +109,7 @@ export function TradeForm({ trade, categories, checklistItems }: TradeFormProps)
       <Card>
         <CardHeader><CardTitle>Trade Details</CardTitle></CardHeader>
         <CardContent className="space-y-4">
-          <div className="grid grid-cols-3 gap-4">
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
             <div className="space-y-2">
               <Label htmlFor="ticker">Ticker Symbol *</Label>
               <Input
@@ -145,7 +145,7 @@ export function TradeForm({ trade, categories, checklistItems }: TradeFormProps)
             </div>
           </div>
 
-          <div className="grid grid-cols-2 gap-4">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div className="space-y-2">
               <Label>Direction *</Label>
               <Select value={form.direction} onValueChange={(v) => set("direction", v)}>
@@ -206,7 +206,7 @@ export function TradeForm({ trade, categories, checklistItems }: TradeFormProps)
             </div>
           </div>
 
-          <div className="grid grid-cols-2 gap-4">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div className="space-y-2">
               <Label htmlFor="entry_date">Entry Date *</Label>
               <Input

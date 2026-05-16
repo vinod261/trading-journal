@@ -75,7 +75,7 @@ export function DashboardFilters({ active }: { active: Record<string, string> })
   const hasActive = Object.keys(active).length > 0;
 
   return (
-    <div className="flex items-center gap-2 flex-wrap">
+    <div className="flex items-center gap-2 overflow-x-auto pb-1 scrollbar-hide">
       {FILTERS.map(({ key, label, options }) => (
         <Select
           key={key}
